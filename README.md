@@ -1,14 +1,14 @@
-# Autonomous Medical Delivery Robot (1st Place — EDSGN 100 Design Competition)
+# Autonomous Medical Delivery Robot (Top-Rated Project — EDSGN 100)
 
 **Author:** Vladlen Spirin  
 **Institution:** Penn State Erie, The Behrend College  
 **Major:** Mechanical Engineering (First-Year, Fall Semester)  
 **Course:** EDSGN 100 — Introduction to Engineering Design (Section 002, Team S2G3)  
-**Award:** 🏆 **1st Place Winner** — Final Course Autonomous Robotics Competition  
+**Recognition:** Top-rated project in the EDSGN 100 course — **55 points out of 50 (110%)**    
 
 ## Overview
 
-This repository documents the end-to-end engineering design, 3D CAD modeling, additive manufacturing (3D printing), hardware debugging, and embedded C++ firmware development of an **Autonomous Medical Delivery Robot**. Designed to transport temperature-sensitive medications reliably across clinical corridors, the prototype navigates complex S-curve paths using infrared line tracking and executes autonomous collision avoidance via ultrasonic sensing.
+This repository documents the end-to-end engineering design, 3D CAD modeling, additive manufacturing (3D printing), hardware debugging, and embedded C++ firmware development of an **Autonomous Medical Delivery Robot**. Designed to transport medications reliably across clinical corridors, the prototype navigates complex S-curve paths using infrared line tracking and executes autonomous collision avoidance via ultrasonic sensing.
 
 <p align="center">
   <img src="images/robot_with_arm_prototype.png" width="520" alt="Autonomous Medical Delivery Robot Prototype with 3D-Printed Manipulator">
