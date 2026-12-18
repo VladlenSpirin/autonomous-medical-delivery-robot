@@ -19,7 +19,7 @@ This repository documents the end-to-end engineering design, 3D CAD modeling, ad
 Click the preview below to watch the robot complete the S-curve track and execute autonomous obstacle-stop braking at the finish line:
 
 <p align="center">
-  <a href="https://youtube.com/shorts/bjVqW7zgaI4?feature=share" target="_blank">
+  <a href="https://youtube.com/shorts/bjVqW7zgaI4?si=fyoVtDYe4XJijTiV?feature=share" target="_blank">
     <img src="images/competition_video_preview.png" width="460" alt="Watch Competition Run Video">
   </a>
 </p>
