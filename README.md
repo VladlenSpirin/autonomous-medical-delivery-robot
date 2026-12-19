@@ -16,7 +16,7 @@ This repository documents the end-to-end engineering design, 3D CAD modeling, ad
 
 ## Competition Run Demo
 
-Click the preview below to watch the robot complete the S-curve track and execute autonomous obstacle-stop braking at the finish line:
+Click the preview below to watch the robot operate **100% autonomously (zero remote or manual control)** — continuously reading its 3-sensor IR array to self-correct its trajectory through sharp S-curves and execute autonomous obstacle-stop braking at the finish line:
 
 <p align="center">
   <a href="https://youtube.com/shorts/bjVqW7zgaI4" target="_blank">
